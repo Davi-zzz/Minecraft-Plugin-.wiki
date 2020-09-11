@@ -7,21 +7,21 @@ davismoraes.0001@gmail.com
 ## current progress is as follows:
 
 ### coins.
--complete.
-- automatic currency converter (takes 64 silver coins and converts to 1 gold) complete.
+> complete.
+> > automatic currency converter (takes 64 silver coins and converts to 1 gold) complete.
+
 
 ### npc generator responsible for exchanges and missions.
--working on it
-
--the npc is currently spawning
+> working on it
+> > the npc is currently spawning
 
 ### professions generator.
--pending.
+> pending.
 
 ### quest system.
--pending.
+> pending.
 
 ### exchange system.
--pending.
+> pending.
 
 
