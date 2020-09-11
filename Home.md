@@ -12,6 +12,7 @@ davismoraes.0001@gmail.com
 
 ### npc generator responsible for exchanges and missions.
 -working on it.
+-the npc is currently spawning
 
 ### professions generator.
 -pending.
